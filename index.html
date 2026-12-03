@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=1"></head><body>
+<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=2"></head><body>
 <title>雪の北海道 旅程表</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
 <div class="app">
@@ -376,6 +376,13 @@
         🍣 夜は、お寿司に温泉、シメパフェ<br>
         ……楽しみすぎる1日✨
       </div>
+      <input class="sr" type="radio" name="tw" id="tw0" checked aria-label="🏮 小樽編">
+      <input class="sr" type="radio" name="tw" id="tw1" aria-label="🗼 札幌編">
+      <nav class="subtabs two" aria-label="d2 sub">
+        <label for="tw0">🏮 小樽編<br>朝〜札幌に着くまで</label>
+        <label for="tw1">🗼 札幌編<br>チェックイン〜夜</label>
+      </nav>
+      <div class="subpane tw0">
       <div class="alert ice">
         <p class="alert-title">⏰ ゆっくり出発できます</p>
         小樽のチェックアウトは12時(レイトチェックアウト)です。
@@ -429,6 +436,18 @@
             </div>
           </details>
         </div>
+      </div>
+        <div class="subnext">
+          <p>👀 札幌に着いたら、札幌編へ！</p>
+          <p class="subnext-sub">「↑」を押すと、このページの最初に戻れるよ</p>
+          <div class="subnext-btns">
+          <label for="tw0" class="here">↑ 🏮 小樽編</label>
+          <label for="tw1" class="go">🗼 札幌編 ▶</label>
+          </div>
+        </div>
+      </div>
+      <div class="subpane tw1">
+      <div class="timeline">
         <div class="stop">
           <span class="time">15:00 🏨</span>
           <p class="place">ホテルマイステイズ札幌駅北口</p>
@@ -554,6 +573,15 @@
         ・天然温泉でゆっくり<br>
         ・シメパフェで甘い〆
       </div>
+        <div class="subnext">
+          <p>👀 1日おつかれさま！朝からの流れは小樽編へ</p>
+          <p class="subnext-sub">「↑」を押すと、このページの最初に戻れるよ</p>
+          <div class="subnext-btns">
+          <label for="tw0" class="go">🏮 小樽編 ▶</label>
+          <label for="tw1" class="here">↑ 🗼 札幌編</label>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 3日目 -->
@@ -576,12 +604,14 @@
         🍦 ひと休みに、きのとやの極上牛乳ソフト🥰 で北海道とお別れ✈️
       </div>
       <div class="timeline">
-        <div class="stop free">
+        <details class="stop free">
+          <summary>
           <span class="time">朝 🍚</span>
           <p class="place">朝ごはん(行けたら・軽めに)</p>
+          </summary>
           <p class="note">せっかくの札幌なので、ホッケ定食が食べられるお店を検討中🐟</p>
           <p class="note">ホテルは食事なしのプランなので、朝は自由だよ</p>
-        </div>
+        </details>
         <div class="stop">
           <span class="time">10:30 🏨</span>
           <p class="place">ホテルマイステイズ札幌駅北口 チェックアウト</p>
