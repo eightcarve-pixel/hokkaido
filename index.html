@@ -1,11 +1,17 @@
-<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=3"></head><body>
+<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=4"></head><body>
 <title>雪の北海道 旅程表</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
+<script>
+(function () {
+  try { var t = localStorage.getItem('shiori-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+})();
+</script>
 <div class="app">
 
   <header class="head">
     <div class="snow s1" aria-hidden="true"></div>
     <div class="snow s2" aria-hidden="true"></div>
+    <button class="theme-btn" type="button" aria-label="ナイト版と昼版を切り替え">🌙</button>
     <p class="eyebrow">Hokkaido Winter Trip</p>
     <h1>❄️ 北海道2泊3日の旅</h1>
     <p class="lead">雪あかりの小樽と札幌へ ♨️</p>
@@ -1459,6 +1465,26 @@
       });
     });
   } catch (e) {}
+})();
+</script>
+<script>
+(function () {
+  var btn = document.querySelector('.theme-btn');
+  if (!btn) return;
+  var root = document.documentElement;
+  function isDark() {
+    var t = root.getAttribute('data-theme');
+    if (t) return t === 'dark';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function paint() { btn.textContent = isDark() ? '☀️' : '🌙'; }
+  btn.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('shiori-theme', next); } catch (e) {}
+    paint();
+  });
+  paint();
 })();
 </script>
 </body></html>

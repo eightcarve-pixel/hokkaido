@@ -19,6 +19,22 @@
   :root:not([data-theme="dark"]) .subnext-btns label.go { background: var(--chip-bg); border-color: var(--lantern); color: var(--title); }
   :root:not([data-theme="dark"]) .subnext { border-color: var(--lantern); }
 }
+/* 手動で昼版にしたとき(スマホがダークモードでも) */
+:root[data-theme="light"] #ot0:checked ~ .subtabs label[for="ot0"],
+:root[data-theme="light"] #ot1:checked ~ .subtabs label[for="ot1"],
+:root[data-theme="light"] #sp0:checked ~ .subtabs label[for="sp0"],
+:root[data-theme="light"] #sp1:checked ~ .subtabs label[for="sp1"],
+:root[data-theme="light"] #mo0:checked ~ .subtabs label[for="mo0"],
+:root[data-theme="light"] #mo1:checked ~ .subtabs label[for="mo1"],
+:root[data-theme="light"] #mo2:checked ~ .subtabs label[for="mo2"],
+:root[data-theme="light"] #mo3:checked ~ .subtabs label[for="mo3"],
+:root[data-theme="light"] #sa0:checked ~ .subtabs label[for="sa0"],
+:root[data-theme="light"] #sa1:checked ~ .subtabs label[for="sa1"],
+:root[data-theme="light"] #tw0:checked ~ .subtabs label[for="tw0"],
+:root[data-theme="light"] #tw1:checked ~ .subtabs label[for="tw1"],
+:root[data-theme="light"] #sp2:checked ~ .subtabs label[for="sp2"] { background: var(--chip-bg); color: var(--title); box-shadow: inset 0 0 0 1.5px var(--lantern); }
+:root[data-theme="light"] .subnext-btns label.go { background: var(--chip-bg); border-color: var(--lantern); color: var(--title); }
+:root[data-theme="light"] .subnext { border-color: var(--lantern); }
 
 /* --- しおりのデザイン --- */
 /* Layout: 雪の夜空のヘッダー(降る雪と灯りの光、下は雪の吹きだまり) → ぬくもり色のタブ →
@@ -472,3 +488,5 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 
 .subtabs.four { flex-wrap: wrap; row-gap: 12px; }
 .subtabs.four label { flex: 1 1 calc(50% - 4px); }
+.head > button.theme-btn:not(.snow):not(.drift) { position: absolute; top: 14px; right: 14px; z-index: 2; width: 40px; height: 40px; padding: 0; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.45); background: rgba(255,255,255,.14); font-size: 19px; line-height: 1; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.head > button.theme-btn:active { transform: scale(.92); }
