@@ -10,6 +10,7 @@
 :root:not([data-theme="dark"]) #mo0:checked ~ .subtabs label[for="mo0"],
 :root:not([data-theme="dark"]) #mo1:checked ~ .subtabs label[for="mo1"],
 :root:not([data-theme="dark"]) #mo2:checked ~ .subtabs label[for="mo2"],
+:root:not([data-theme="dark"]) #mo3:checked ~ .subtabs label[for="mo3"],
 :root:not([data-theme="dark"]) #sa0:checked ~ .subtabs label[for="sa0"],
 :root:not([data-theme="dark"]) #sa1:checked ~ .subtabs label[for="sa1"],
 :root:not([data-theme="dark"]) #tw0:checked ~ .subtabs label[for="tw0"],
@@ -401,6 +402,9 @@ h1, h2, h3, p { margin: 0; }
 #mo2:checked ~ .subtabs label[for="mo2"] { background: var(--lantern); color: #3A2210; }
 #mo2:focus-visible ~ .subtabs label[for="mo2"] { outline: 3px solid var(--lantern); outline-offset: 2px; }
 #mo2:checked ~ .subpane.mo2 { display: block; }
+#mo3:checked ~ .subtabs label[for="mo3"] { background: var(--lantern); color: #3A2210; }
+#mo3:focus-visible ~ .subtabs label[for="mo3"] { outline: 3px solid var(--lantern); outline-offset: 2px; }
+#mo3:checked ~ .subpane.mo3 { display: block; }
 #sa0:checked ~ .sapane.sa0, #sa1:checked ~ .sapane.sa1 { display: block; }
 .sapane { display: none; }
 #sa0:focus-visible ~ .subtabs label[for="sa0"], #sa1:focus-visible ~ .subtabs label[for="sa1"] { outline: 3px solid var(--lantern); outline-offset: 2px; }
@@ -410,7 +414,7 @@ h1, h2, h3, p { margin: 0; }
 .nav-title { margin: 16px 4px 8px; font-size: clamp(11px, 3.6vw, 15px); font-weight: 800; color: var(--title); white-space: nowrap; }
 .subtabs.three { background: none; border: none; padding: 0; gap: 8px; margin: 4px 4px 18px; border-radius: 0; }
 .subtabs.three label { font-size: 12px; padding: 11px 2px 10px; border-radius: 14px; background: var(--card); border: 1.5px solid var(--line); box-shadow: 0 4px 0 var(--line), 0 6px 8px rgba(0,0,0,.18); transition: transform .08s, box-shadow .08s; }
-#mo0:checked ~ .subtabs.three label[for="mo0"], #mo1:checked ~ .subtabs.three label[for="mo1"], #mo2:checked ~ .subtabs.three label[for="mo2"] { border-color: var(--lantern); box-shadow: 0 1px 0 rgba(0,0,0,.35); transform: translateY(3px); }
+#mo0:checked ~ .subtabs.three label[for="mo0"], #mo1:checked ~ .subtabs.three label[for="mo1"], #mo2:checked ~ .subtabs.three label[for="mo2"], #mo3:checked ~ .subtabs.three label[for="mo3"] { border-color: var(--lantern); box-shadow: 0 1px 0 rgba(0,0,0,.35); transform: translateY(3px); }
 .who-tag { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: var(--chip-bg); color: var(--title); margin-left: 6px; }
 .subnext { margin: 22px 4px 4px; padding: 14px 14px 12px; background: var(--card); border: 1.5px dashed var(--lantern); border-radius: 18px; text-align: center; }
 .subnext p { margin: 0 0 10px; font-size: 13px; font-weight: 700; color: var(--title); }
@@ -465,3 +469,6 @@ details.stop > summary { list-style: none; cursor: pointer; }
 details.stop > summary::-webkit-details-marker { display: none; }
 details.stop > summary .place::after { content: " ▼"; font-size: 10px; color: var(--mid); }
 details.stop[open] > summary .place::after { content: " ▲"; }
+
+.subtabs.four { flex-wrap: wrap; row-gap: 12px; }
+.subtabs.four label { flex: 1 1 calc(50% - 4px); }
