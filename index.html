@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=5"></head><body>
+<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=6"></head><body>
 <title>雪の北海道 旅程表</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
 <script>
@@ -411,6 +411,7 @@
       </div>
       <input class="sr" type="radio" name="tw" id="tw0" checked aria-label="🏮 小樽編">
       <input class="sr" type="radio" name="tw" id="tw1" aria-label="🗼 札幌編">
+      <input class="sr" type="radio" name="tw" id="tw2" aria-label="📝 2日目のメモ">
       <nav class="subtabs two" aria-label="d2 sub">
         <label for="tw0">🏮 小樽編<br>朝〜札幌に着くまで</label>
         <label for="tw1">🗼 札幌編<br>チェックイン〜夜</label>
@@ -595,10 +596,11 @@
           <p class="note">🚶 大通公園から歩いて10〜15分くらい</p>
           <p class="note">🍺 Niftyクーポンでビール付2200円🉐</p>
           <p class="note">⚠️ 受付で📱のクーポン画面を見せる</p>
-          <div class="links">
+          <div class="links grid2">
             <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89%20%E6%B9%AF%E9%A6%99%E9%83%B7%20%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%977%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE&amp;travelmode=walking" target="_blank" rel="noopener">📍 道順</a>
             <a href="https://www.toukakyo.jp/" target="_blank" rel="noopener">公式サイト</a>
             <a href="https://onsen.nifty.com/sapporo-onsen/onsen000043/coupon/" target="_blank" rel="noopener">ニフティ温泉 割引券</a>
+            <a href="#" class="jump" data-tab="r2" data-sub="tw2" data-target="d2memo">♨️ ほかの温泉</a>
           </div>
         </details>
         <details class="stop highlight">
@@ -633,11 +635,61 @@
         🍨 シメパフェで甘〜く締めくくり
       </div>
         <div class="subnext">
+          <p>📝 2日目のメモもチェックしてね！</p>
+          <p class="subnext-sub">湯香郷のほかの温泉の候補</p>
+          <div class="subnext-btns">
+          <label for="tw2" class="go" data-scroll="d2memo">📝 メモを見る ▶</label>
+          </div>
+        </div>
+        <div class="subnext">
           <p>👀 1日おつかれさま！朝からの流れは小樽編へ</p>
           <p class="subnext-sub">「↑」を押すと、このページの最初に戻れるよ</p>
           <div class="subnext-btns">
           <label for="tw0" class="go">🏮 小樽編 ▶</label>
           <label for="tw1" class="here">↑ 🗼 札幌編</label>
+          </div>
+        </div>
+      </div>
+      <div class="subpane tw2">
+      <h3 class="food-sec" id="d2memo">📝 2日目のメモ</h3>
+      <div class="alert ice">
+        <p class="alert-title">♨️ 温泉は、湯香郷で決まり！</p>
+        📍 すすきの。シメパフェの店も近い<br>
+        🍺 Niftyクーポンでビール付き<br>
+        🕘 21時すぎに入ると、ふだんの料金も安い<br>
+        ✅ 夜の流れにいちばん合うよ
+      </div>
+      <div class="alert">
+        <p class="alert-title">🤫 ネタ:1駅となりに550円の温泉</p>
+        ♨️ 苗穂駅前温泉 蔵ノ湯<br>
+        🚃 札幌駅から1駅の苗穂駅<br>
+        🚶 苗穂駅から歩いてすぐ<br>
+        💴 入浴料 550円(大人)<br>
+        🕙 10:00〜24:00(最終受付23:00)<br>
+        🌿 天然温泉・洞窟の露天風呂・サウナ<br>
+        <span class="map-note" style="display:block;text-align:left;margin-top:4px">※タオルの有無は公式に書いてなかったよ</span>
+        <div class="links grid2">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E8%8B%97%E7%A9%82%E9%A7%85%E5%89%8D%E6%B8%A9%E6%B3%89%20%E8%94%B5%E3%83%8E%E6%B9%AF&amp;travelmode=transit" target="_blank" rel="noopener">📍 道順</a>
+          <a href="https://kuranoyu.com/" target="_blank" rel="noopener">公式サイト</a>
+        </div>
+      </div>
+      <div class="alert ice">
+        <p class="alert-title">🌃 ぜいたく枠:駅直結の展望温泉</p>
+        ♨️ プラウブラン<br>
+        🏨 JRタワーホテル日航札幌の中<br>
+        🏙️ 22階から札幌の街を見ながら入れる<br>
+        🚉 札幌駅直結の天然温泉<br>
+        💴 3,300円(1人)<br>
+        🕛 12:00〜23:00(最終入館22:30)
+        <div class="links">
+          <a href="https://www.jrhotels.co.jp/tower/spa/" target="_blank" rel="noopener">公式サイト</a>
+        </div>
+      </div>
+      <p class="map-note" style="margin-top:8px">※料金・時間は、行く前に公式で確認しよう</p>
+        <div class="subnext">
+          <p>🗼 札幌編に戻ろう</p>
+          <div class="subnext-btns">
+          <label for="tw1" class="go">◀ 🗼 札幌編</label>
           </div>
         </div>
       </div>
