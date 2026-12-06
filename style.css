@@ -477,6 +477,7 @@ img[width][height] { height: auto; }
 
 /* --- 2日目の小樽編・札幌編タブ --- */
 #tw0:checked ~ .subpane.tw0, #tw1:checked ~ .subpane.tw1 { display: block; }
+#d3m0:checked ~ .subpane.d3m0, #d3m1:checked ~ .subpane.d3m1 { display: block; }
 #tw0:focus-visible ~ .subtabs label[for="tw0"], #tw1:focus-visible ~ .subtabs label[for="tw1"] { outline: 3px solid var(--lantern); outline-offset: 2px; }
 #tw0:checked ~ .subtabs label[for="tw0"], #tw1:checked ~ .subtabs label[for="tw1"] { background: var(--lantern); color: #3A2210; border-color: var(--lantern); box-shadow: 0 1px 0 rgba(0,0,0,.35); transform: translateY(3px); }
 

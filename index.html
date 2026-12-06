@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=4"></head><body>
+<!doctype html><html><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><meta name="apple-mobile-web-app-title" content="北海道しおり"><meta name="application-name" content="北海道しおり"><meta name="theme-color" content="#1D3257"><link rel="stylesheet" href="style.css?v=5"></head><body>
 <title>雪の北海道 旅程表</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap">
 <script>
@@ -651,6 +651,9 @@
         <img class="map-img" src="img/day3-flow.webp" width="1536" height="1024" decoding="async" loading="lazy" alt="3日目の旅の流れ:ホテルマイステイズ札幌駅北口を10:30にチェックアウト、札幌駅の根室花まるで回転寿司、新千歳空港でお土産、JAL2010便で15:30発、伊丹空港17:30着">
         <p class="map-note">ピンチで拡大して見てね 🔍</p>
       </div>
+      <input class="sr" type="radio" name="d3m" id="d3m0" checked aria-label="📅 3日目の流れ">
+      <input class="sr" type="radio" name="d3m" id="d3m1" aria-label="📝 3日目のメモ">
+      <div class="subpane d3m0" id="d3flow">
       <div class="alert">
         <p class="alert-title">🎉 今日のメイン(4人(?)の思い出をお土産に💕)</p>
         🍣 お昼は花まるステラ店で回転寿司<br>
@@ -681,7 +684,7 @@
             <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%A0%B9%E5%AE%A4%E8%8A%B1%E3%81%BE%E3%82%8B%20JR%E3%82%BF%E3%83%AF%E3%83%BC%E3%82%B9%E3%83%86%E3%83%A9%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9%E5%BA%97%20%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%975%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE&amp;travelmode=walking" target="_blank" rel="noopener">📍 道順</a>
             <a href="https://www.sushi-hanamaru.com/blog/details/post_98.html" target="_blank" rel="noopener">受付方法(公式)</a>
             <a href="https://tabelog.com/hokkaido/A0101/A010101/1001102/" target="_blank" rel="noopener">食べログ</a>
-            <a href="#" class="jump" data-tab="r3" data-target="d3memo">🔄 混んでたら</a>
+            <a href="#" class="jump" data-tab="r3" data-sub="d3m1" data-target="d3memo">🔄 混んでたら</a>
           </div>
         </details>
         <div class="stop">
@@ -775,6 +778,15 @@
           <p class="note">「各隊員、任務遂行ありがとう❤️<br>　おつかれさまでしたー😽💕」</p>
         </details>
       </div>
+        <div class="subnext">
+          <p>📝 3日目のメモもチェックしてね！</p>
+          <p class="subnext-sub">花まるの整理券・混んでたときの作戦</p>
+          <div class="subnext-btns">
+          <label for="d3m1" class="go" data-scroll="d3memo">📝 メモを見る ▶</label>
+          </div>
+        </div>
+      </div>
+      <div class="subpane d3m1">
       <h3 class="food-sec" id="d3memo">📝 3日目のメモ</h3>
       <div class="alert">
         <p class="alert-title">🎫 花まるの整理券のとり方</p>
@@ -803,6 +815,13 @@
         <div class="links grid2">
           <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E6%A0%B9%E5%AE%A4%E8%8A%B1%E3%81%BE%E3%82%8B%20%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E6%9C%AD%E5%B9%8C%E3%83%93%E3%83%AB%20miredo%E5%BA%97%20%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1&amp;travelmode=walking" target="_blank" rel="noopener">📍 miredo店へ</a>
           <a href="#" class="jump" data-tab="r6" data-sub="sp1">🍣 札幌グルメ</a>
+        </div>
+      </div>
+        <div class="subnext">
+          <p>📅 3日目の流れに戻ろう</p>
+          <div class="subnext-btns">
+          <label for="d3m0" class="go" data-scroll="d3flow">◀ 📅 3日目の流れ</label>
+          </div>
         </div>
       </div>
     </section>
@@ -1218,7 +1237,7 @@
           <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%9B%9E%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E6%A0%B9%E5%AE%A4%E8%8A%B1%E3%81%BE%E3%82%8B%20%E5%A4%A7%E5%90%8C%E7%94%9F%E5%91%BD%E6%9C%AD%E5%B9%8C%E3%83%93%E3%83%AB%20miredo%E5%BA%97%20%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%973%E6%9D%A1%E8%A5%BF3%E4%B8%81%E7%9B%AE1&amp;travelmode=walking" target="_blank" rel="noopener">📍 道順</a>
           <a href="https://www.sushi-hanamaru.com/store/details/_miredo.html" target="_blank" rel="noopener">公式HP</a>
           <a href="https://tabelog.com/hokkaido/A0101/A010101/1064959/" target="_blank" rel="noopener">食べログ</a>
-          <a href="#" class="jump" data-tab="r3" data-target="d3memo">🔄 作戦メモを見る</a>
+          <a href="#" class="jump" data-tab="r3" data-sub="d3m1" data-target="d3memo">🔄 作戦メモを見る</a>
         </div>
       </div>
 
@@ -1567,7 +1586,7 @@
     document.querySelectorAll('.subnext-btns label').forEach(function (lb) {
       lb.addEventListener('click', function () {
         var sec = lb.closest('section');
-        var nav = sec && sec.querySelector('.subtabs');
+        var nav = (lb.dataset.scroll && document.getElementById(lb.dataset.scroll)) || (sec && sec.querySelector('.subtabs'));
         if (!nav) return;
         setTimeout(function () {
           var y = nav.getBoundingClientRect().top + window.pageYOffset - 12;
