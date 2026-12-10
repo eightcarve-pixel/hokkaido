@@ -548,7 +548,11 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 @media (prefers-reduced-motion: reduce) { .head .snow.s3 { animation: none; } }
 
 /* 小隊メンバー:カードを外して庁舎を見せ、肩書きは名前の上に */
-.members .duo { margin-top: 150px; }
+.members .duo { margin-top: 88px; }
+.members { background-size: auto, auto 117.6%; background-position: 0 0, center 0; }
+.members .duo figcaption { display: inline-block; padding: 6px 12px 7px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); margin-top: 2px; }
+.members .duo figure:first-child figcaption { background: rgba(70,44,18,.55); }
+.members .duo figure:last-child figcaption { background: rgba(122,60,26,.55); }
 .members .duo .role { display: block; font-size: 11px; letter-spacing: .1em; color: #FFD38A; text-shadow: 0 0 4px rgba(0,0,0,.9), 0 1px 8px rgba(0,0,0,.85); }
 .members .duo .ai-l { font-size: 1.15em; }
 .members .duo figcaption { text-shadow: 0 0 4px rgba(0,0,0,.85), 0 1px 8px rgba(0,0,0,.8); }
