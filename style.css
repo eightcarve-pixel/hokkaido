@@ -515,3 +515,34 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 .members .mem { border: 1px solid rgba(255, 255, 255, 0.16); text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75); }
 .members .duo figcaption, .members .duo-note { color: #F6EEDF; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7); }
 .members .duo img { opacity: 0.85; }
+
+/* トップの雪を少し増やす(3層目+粒の追加) */
+.head .snow.s1 {
+  background-image:
+    radial-gradient(2.5px 2.5px at 20px 30px, #fff, transparent),
+    radial-gradient(3.5px 3.5px at 90px 80px, #fff, transparent),
+    radial-gradient(2px 2px at 150px 130px, #fff, transparent),
+    radial-gradient(3px 3px at 55px 165px, #fff, transparent),
+    radial-gradient(2px 2px at 175px 15px, #fff, transparent),
+    radial-gradient(2.8px 2.8px at 120px 185px, #fff, transparent),
+    radial-gradient(2.2px 2.2px at 10px 110px, #fff, transparent),
+    radial-gradient(3px 3px at 135px 55px, #fff, transparent);
+}
+.head .snow.s2 {
+  background-image:
+    radial-gradient(1.8px 1.8px at 30px 20px, rgba(255,255,255,.85), transparent),
+    radial-gradient(1.5px 1.5px at 100px 90px, rgba(255,255,255,.85), transparent),
+    radial-gradient(2px 2px at 60px 60px, rgba(255,255,255,.85), transparent),
+    radial-gradient(1.6px 1.6px at 15px 100px, rgba(255,255,255,.85), transparent),
+    radial-gradient(1.8px 1.8px at 85px 10px, rgba(255,255,255,.85), transparent);
+}
+.head .snow.s3 {
+  background-image:
+    radial-gradient(4px 4px at 40px 60px, rgba(255,255,255,.95), transparent),
+    radial-gradient(3.5px 3.5px at 200px 150px, rgba(255,255,255,.9), transparent),
+    radial-gradient(4.5px 4.5px at 130px 250px, rgba(255,255,255,.9), transparent);
+  background-size: 260px 280px;
+  animation: fall3 8s linear infinite;
+}
+@keyframes fall3 { to { background-position: 40px 280px; } }
+@media (prefers-reduced-motion: reduce) { .head .snow.s3 { animation: none; } }
