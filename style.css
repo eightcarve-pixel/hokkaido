@@ -501,3 +501,15 @@ details.stop[open] > summary .place::after { content: " ▲"; }
     linear-gradient(170deg, var(--head-top), var(--head-bottom));
 }
 .head h1, .head .lead, .head .dates { text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55); }
+
+/* 小隊メンバーの背景:雪の赤れんが庁舎 */
+.members {
+  background:
+    linear-gradient(180deg, rgba(12, 22, 46, 0.38) 0%, rgba(12, 22, 46, 0.55) 55%, rgba(12, 22, 46, 0.78) 100%),
+    url("img/members-bg.webp") center 40% / cover no-repeat;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+.members h3 { color: #CFE3FF; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6); }
+.members .mem.human { background: rgba(70, 44, 18, 0.78); color: #FFD38A; }
+.members .mem.ai { background: rgba(22, 44, 78, 0.78); color: #A9D4FF; }
+.members .duo figcaption, .members .duo-note { color: #F6EEDF; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7); }
