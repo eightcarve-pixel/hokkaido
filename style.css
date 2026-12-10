@@ -546,3 +546,9 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 }
 @keyframes fall3 { to { background-position: 40px 280px; } }
 @media (prefers-reduced-motion: reduce) { .head .snow.s3 { animation: none; } }
+
+/* 小隊メンバー:カードを外して庁舎を見せ、肩書きは名前の上に */
+.members .duo { margin-top: 150px; }
+.members .duo .role { display: block; font-size: 11px; letter-spacing: .1em; color: #FFD38A; text-shadow: 0 0 4px rgba(0,0,0,.9), 0 1px 8px rgba(0,0,0,.85); }
+.members .duo .ai-l { font-size: 1.15em; }
+.members .duo figcaption { text-shadow: 0 0 4px rgba(0,0,0,.85), 0 1px 8px rgba(0,0,0,.8); }
