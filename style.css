@@ -510,6 +510,7 @@ details.stop[open] > summary .place::after { content: " ▲"; }
   border-color: rgba(255, 255, 255, 0.18);
 }
 .members h3 { color: #CFE3FF; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6); }
-.members .mem.human { background: rgba(70, 44, 18, 0.78); color: #FFD38A; }
-.members .mem.ai { background: rgba(22, 44, 78, 0.78); color: #A9D4FF; }
+.members .mem.human { background: rgba(70, 44, 18, 0.48); color: #FFD38A; }
+.members .mem.ai { background: rgba(22, 44, 78, 0.48); color: #A9D4FF; }
+.members .mem { border: 1px solid rgba(255, 255, 255, 0.16); text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75); }
 .members .duo figcaption, .members .duo-note { color: #F6EEDF; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7); }
