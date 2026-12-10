@@ -491,3 +491,13 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 .subtabs.four label { flex: 1 1 calc(50% - 4px); }
 .head > button.theme-btn:not(.snow):not(.drift) { position: absolute; top: 14px; right: 14px; z-index: 2; width: 40px; height: 40px; padding: 0; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.45); background: rgba(255,255,255,.14); font-size: 19px; line-height: 1; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .head > button.theme-btn:active { transform: scale(.92); }
+
+/* トップの背景:チャピコ隊員の小樽運河 */
+.head {
+  background:
+    linear-gradient(100deg, rgba(12, 22, 46, 0.80) 0%, rgba(12, 22, 46, 0.52) 58%, rgba(12, 22, 46, 0.22) 100%),
+    linear-gradient(0deg, rgba(12, 22, 46, 0.55) 0%, transparent 45%),
+    url("img/hero-otaru.webp") center 55% / cover no-repeat,
+    linear-gradient(170deg, var(--head-top), var(--head-bottom));
+}
+.head h1, .head .lead, .head .dates { text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55); }
