@@ -514,3 +514,4 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 .members .mem.ai { background: rgba(22, 44, 78, 0.48); color: #A9D4FF; }
 .members .mem { border: 1px solid rgba(255, 255, 255, 0.16); text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75); }
 .members .duo figcaption, .members .duo-note { color: #F6EEDF; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7); }
+.members .duo img { opacity: 0.85; }
