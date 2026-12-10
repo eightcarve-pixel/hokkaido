@@ -505,7 +505,7 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 /* 小隊メンバーの背景:雪の赤れんが庁舎 */
 .members {
   background:
-    linear-gradient(180deg, rgba(12, 22, 46, 0.28) 0%, rgba(12, 22, 46, 0.45) 55%, rgba(12, 22, 46, 0.70) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.10) 0%, rgba(8, 10, 20, 0.28) 55%, rgba(12, 22, 46, 0.62) 100%),
     url("img/members-bg2.webp") center 40% / cover no-repeat;
   border-color: rgba(255, 255, 255, 0.18);
 }
