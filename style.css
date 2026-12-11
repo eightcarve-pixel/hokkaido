@@ -556,6 +556,3 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 .members .duo .role { display: block; font-size: 11px; letter-spacing: .1em; color: #FFD38A; text-shadow: 0 0 4px rgba(0,0,0,.9), 0 1px 8px rgba(0,0,0,.85); }
 .members .duo .ai-l { font-size: 1.15em; line-height: 1; }
 .members .duo figcaption { text-shadow: 0 0 4px rgba(0,0,0,.85), 0 1px 8px rgba(0,0,0,.8); }
-
-/* トップの合言葉バッジ:ふちをやわらかく光らせる */
-.count { border-color: #EBC690; box-shadow: 0 0 6px rgba(235,200,150,.5), 0 0 16px rgba(230,195,145,.3), inset 0 0 8px rgba(235,200,150,.16); }
