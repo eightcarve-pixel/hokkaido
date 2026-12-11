@@ -558,4 +558,4 @@ details.stop[open] > summary .place::after { content: " ▲"; }
 .members .duo figcaption { text-shadow: 0 0 4px rgba(0,0,0,.85), 0 1px 8px rgba(0,0,0,.8); }
 
 /* トップの合言葉バッジ:ふちをやわらかく光らせる */
-.count { border-color: #F5C67F; box-shadow: 0 0 6px rgba(245,198,130,.52), 0 0 16px rgba(242,192,118,.32), inset 0 0 8px rgba(245,198,130,.17); }
+.count { border-color: #EBC690; box-shadow: 0 0 6px rgba(235,200,150,.5), 0 0 16px rgba(230,195,145,.3), inset 0 0 8px rgba(235,200,150,.16); }
